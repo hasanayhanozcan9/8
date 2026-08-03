@@ -1,0 +1,14 @@
+====================================================================
+RESMİ FİKRİ MÜLKİYET VE PATENT BEYANI - FAZ 17 (REPO 8)
+====================================================================
+SAHİP KİMLİĞİ: Hasan Ayhan Özcan
+ODAK ENDÜSTRİLER: İklim Mühendisliği, Biyokimya (Sentetik Kan/Genetik), Yörünge Savunması, Ulaşım, Hukuk Yapay Zekası
+TARİH DAMGASI: 3 Ağustos 2026
+
+HUKUKİ BEYAN:
+Bu repoda açıklanan Sentetik Kan Biyoreaktörü, İklim Kontrol Ağı, 
+Yörünge Kinetik Silahları ve Dijital Bilinç motorları gibi 9 devasa 
+sistemin tüm %100 gerçek üretim kodları Hasan Ayhan Özcan'ın şahsi 
+fikri mülkiyetidir. Tüm algoritmalar yerel donanımda PGP / AES-256 
+ile şifrelenmiştir.
+====================================================================
